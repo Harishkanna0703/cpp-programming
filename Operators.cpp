@@ -2,8 +2,10 @@
 using namespace std;
 int main()
 {
+   //Arithmetic Operators
+
    int a = 10; //Declaring the variable a and initializing it with the value 10
-   int b = 8; //Declaring the variable b and initializing it with the value 20
+   int b = 8; //Declaring the variable b and initializing it with the value 8
 
    cout << "a = " << a << " b = " << b << endl;
    cout << "--------------------------" << endl;
@@ -26,10 +28,10 @@ int main()
    cout << "---------------------------" << endl;
 
 
-   float c = 10.5;
+   float c = 10.5; // Float datatype has 8 bytes of memory.
    int d = 4;
    
-   cout << "Division of c and d = " << c/d << endl;
+   cout << "Division of c and d = " << c/d << endl; //C++ automatically converts the datatype to larger data type. It is called Type conversion.
    
    //typecasting
    cout << "Division of a and b = " << float(a)/b << endl;
